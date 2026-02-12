@@ -1,0 +1,39 @@
+premiere partie:
+
+1- Address IP de www.iitb.ac.in :
+103.21.124.133
+
+2- Address IP du serveur DNS :
+192.168.2.1
+
+3- type de reponse:
+Non autoritaire
+
+4- serveur DNS autoritaire :
+Serveur: dns3.iitb.ac.in
+Address : 103.21.125.129
+
+Deuxieme Partie:
+5.
+a- numero du paquet : 2738
+b- requette envoyé via UDP
+6.
+a- numero du paquet 2739
+b- requete envoye via UDP
+c- port de destination:53
+d- port source:53
+e-adresse ip : 192.168.2.1
+7.
+a-nombre de question :1
+b-nombre de reponse : 0
+8.
+a. question: 1
+b. réponse: 1
+9. 
+a-numero de la requete : 27
+b-numéro du paquet correspondant à la requête DNS :1125
+c-numéro du paquet correspondant à la réponse DNS reçue
+
+
+
+
